@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://c30107x0k8ebh"]
+
+[ext_resource type="Script" uid="uid://dqwxqif35tsdj" path="res://ending.gd" id="1_fsb5k"]
+[ext_resource type="FontFile" uid="uid://5046e7le8c82" path="res://Fonts/Cinzel-Regular.ttf" id="2_iggq8"]
+[ext_resource type="FontFile" uid="uid://thwir5pjj6ry" path="res://Fonts/EBGaramond-Regular.ttf" id="3_4jooh"]
+
+[node name="Ending" type="Control" unique_id=2026075301]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fsb5k")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=415288660]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.08627451, 0.15686275, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1562985133]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Verdict Title" type="Label" parent="VBoxContainer" unique_id=1812779444]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("2_iggq8")
+theme_override_font_sizes/font_size = 36
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Path Verdict text" type="Label" parent="VBoxContainer" unique_id=1717849914]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("3_4jooh")
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Origin Moment" type="Label" parent="VBoxContainer" unique_id=1444383977]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("3_4jooh")
+autowrap_mode = 2
+
+[node name="Final Stats" type="Label" parent="VBoxContainer" unique_id=1439381453]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("3_4jooh")
+autowrap_mode = 2
+
+[node name="Play Again" type="Button" parent="VBoxContainer" unique_id=1007820360]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_4jooh")
+theme_override_font_sizes/font_size = 18
+text = "Play Again
+"

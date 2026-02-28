@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://c2v036h3f3j2n"]
+
+[ext_resource type="Script" uid="uid://d2ikb32s18odt" path="res://StartScreen.gd" id="1_s4vtk"]
+[ext_resource type="FontFile" uid="uid://5046e7le8c82" path="res://Fonts/Cinzel-Regular.ttf" id="2_mqr7l"]
+[ext_resource type="FontFile" uid="uid://thwir5pjj6ry" path="res://Fonts/EBGaramond-Regular.ttf" id="3_t2adt"]
+
+[sub_resource type="Theme" id="Theme_s4vtk"]
+
+[node name="Control" type="Control" unique_id=1618865389]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 2.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_s4vtk")
+script = ExtResource("1_s4vtk")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=226683817]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -3.0
+offset_right = -2.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.039215688, 0.08627451, 0.15686275, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=404575691]
+layout_mode = 0
+offset_left = 314.0
+offset_top = 211.0
+offset_right = 863.0
+offset_bottom = 385.0
+alignment = 1
+
+[node name="Title" type="Label" parent="VBoxContainer" unique_id=1740743901]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7882353, 0.65882355, 0.29803923, 1)
+theme_override_fonts/font = ExtResource("2_mqr7l")
+theme_override_font_sizes/font_size = 48
+text = "The Weight of Office."
+horizontal_alignment = 1
+
+[node name="Tagline" type="Label" parent="VBoxContainer" unique_id=185860144]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9098039, 0.8784314, 0.8156863, 1)
+theme_override_fonts/font = ExtResource("3_t2adt")
+theme_override_font_sizes/font_size = 20
+text = "Everyone begins with good intentions."
+horizontal_alignment = 1
+
+[node name="LineEdit" type="LineEdit" parent="VBoxContainer" unique_id=193691396]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7882353, 0.65882355, 0.29803923, 1)
+theme_override_fonts/font = ExtResource("3_t2adt")
+placeholder_text = "Enter Your Name Here"
+alignment = 1
+
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=428780671]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7882353, 0.65882355, 0.29803923, 1)
+theme_override_colors/font_pressed_color = Color(0.7882353, 0.65882355, 0.29803923, 1)
+theme_override_colors/font_hover_color = Color(0.7882353, 0.65882355, 0.29803923, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.7882353, 0.65882355, 0.29803923, 1)
+theme_override_fonts/font = ExtResource("3_t2adt")
+theme_override_font_sizes/font_size = 20
+text = "Begin your term."
+
+[node name="Exit" type="Button" parent="VBoxContainer" unique_id=67813789]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.7882353, 0.65882355, 0.29803923, 1)
+theme_override_colors/font_pressed_color = Color(0.7882353, 0.65882355, 0.29803923, 1)
+theme_override_colors/font_hover_color = Color(0.7882353, 0.65882355, 0.29803923, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.7882353, 0.65882355, 0.29803923, 1)
+theme_override_fonts/font = ExtResource("3_t2adt")
+theme_override_font_sizes/font_size = 20
+text = "Exit"
